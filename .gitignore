@@ -1,0 +1,53 @@
+# =============================================================================
+# .gitignore — services/ai-orchestrator
+# =============================================================================
+# Folder ini di-commit ke repo mcp-universal-agent-system.
+# Exclude: data lokal, secrets, caches, build artifacts.
+
+# Secrets & env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases & caches
+brain/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+.cache/
+
+# Test artefacts
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Generated runtime data (contain personal contact info)
+rbac_contacts.json
+*.bak
+*.bak.*
